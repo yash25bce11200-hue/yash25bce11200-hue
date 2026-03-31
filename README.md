@@ -1,4 +1,10 @@
-## Hi there 👋
+## PROFILE
+
+ I am a first-year Computer Science student who is passionate about technology and eager to learn new skills. I have a basic understanding of programming and I am interested in exploring different areas of computer science.
+
+🎯 What I Hope to Learn
+
+Over the next few years, I aim to develop strong programming skills in languages like Python and C++. I want to learn web development, data structures, and problem-solving techniques. I am also interested in exploring fields like artificial intelligence and software development. My goal is to build real-world projects, improve my technical knowledge, and prepare myself for future internships and career opportunities.
 
 <!--
 **yash25bce11200-hue/yash25bce11200-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
